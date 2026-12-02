@@ -2,28 +2,41 @@
 
 namespace Database\Seeders;
 
-use Illuminate\Database\Seeder;
 use App\Models\Berita;
+use Illuminate\Database\Seeder;
 
-class BeritaSeeder extends Seeder
+class DatabaseSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
     public function run(): void
     {
-        Berita::create([
-            'judul' => 'Timnas Juara',
-            'slug' => 'timnas-juara',
-            'penulis' => 'Yanuar Eka',
-            'konten' => 'Timnas Indonesia berhasil menjadi juara di ajang Piala AFF setelah mengalahkan Thailand dengan skor 4-2 di Stadion Nasional Singapura. Kemenangan ini menjadi kebanggaan bagi seluruh rakyat Indonesia.',
-        ]);
+      Berita::create([
+    'judul' => 'Jurnalis Inggris Siarkan Sejumlah Klub Tertarik dengan Mitchell Baker, Striker Timnas Indonesia Bisa ke Eropa saat Bursa Transfer',
+    'slug' => 'jurnalis-inggris-siarkan-klub-tertarik-mitchell-baker',
+    'penulis' => 'Yanuar Eka',
+    'konten' => <<<'TEKS'
+BOLASPORT.COM - Striker timnas Indonesia, Mitchell Baker, dikabarkan mendapat ketertarikan dari klub-klub Inggris dan Eropa.
+
+Dilansir dari cuitan jurnalis Inggris, Pete O'Rourke, Mitchell Baker kabarnya mendapat ketertarikan dari sejumlah klub di kawasan Britania Raya serta Eropa.
+
+Di sisi lain, striker timnas Indonesia itu bakal merampungkan studinya pada Desember 2026 ini di Georgetown University.
+
+Sehingga, Mitchell Baker bisa pindah ke Eropa saat bursa transfer paruh musim dibuka pada Januari 2027.
+
+Pete O'Rourke adalah jurnalis dari media Inggris, Football Insider.
+
+"Sejumlah klub di seluruh Inggris dan Eropa tengah mengincar bintang tim nasional Indonesia, Mitchell Baker," tulis Pete.
+
+Sementara itu, bak gayung bersambut, Mitchell Baker memang punya impian mencari klub baru pada Januari 2027.
+TEKS,
+]);
 
         Berita::create([
-            'judul' => 'Piala Dunia 2022',
-            'slug' => 'piala-dunia-2022',
-            'penulis' => 'Whybeco',
-            'konten' => 'Piala Dunia 2022 diselenggarakan di Qatar pada bulan November 2022. Ini adalah turnamen sepak bola internasional bergengsi yang diikuti oleh berbagai negara.',
+            'judul' => 'Judul Berita Kedua Kamu',
+            'slug' => 'judul-berita-kedua-kamu',
+            'penulis' => 'Yanuar Eka',
+            'konten' => 'Tulis isi berita kedua kamu di sini.',
         ]);
+
+        $this->call(MahasiswaSeeder::class);
     }
 }
